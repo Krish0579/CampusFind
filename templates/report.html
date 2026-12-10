@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Campus Find App</title>
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link href="https://googleapis.com" rel="stylesheet">
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head> 
+    <body class="report">
+        <div class="lost">
+            <h2>Lost Something on Campus?</h2>
+            <h6>Report your lost item here. CampusFind matches lost and found reports automatically and notifies both sides.</h6>
+            
+            <div class="stats">
+                <div><strong>214</strong><span>items reunited</span></div>
+                <div><strong>38</strong><span>open reports</span></div>
+                <div><strong>92%</strong><span>match rate</span></div>
+            </div>
+        </div>
+
+        <div class="items-wrapper">
+            <div class="filter-bar">
+                <button class="tab "><a href="#">All</a></button>
+                <button class="tab"><a href="#">Lost</a></button>
+                <button class="tab"><a href="#">Found</a></button>
+            </div>
+
+            <input type="text" class="search-input" placeholder="Search — e.g. black wallet, calculator, ID card...">
+
+
+        </div>
+    </body>
+</html>
