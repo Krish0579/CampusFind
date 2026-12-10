@@ -109,3 +109,82 @@ text-align: center;
     object-fit: cover;       
     border-radius: 10px;
 }
+.report {
+    background-color: #f4f3f8;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+.lost {
+    max-width: 1100px;
+    margin: 0 auto 20px auto;
+    background-color: #ebe9f5;
+    padding: 28px 32px;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.lost h2 {
+    margin: 0 0 8px 0;
+    font-size: 24px;
+    color: #1e1e2f;
+}
+
+.lost h6 {
+    margin: 0 0 18px 0;
+    font-size: 14px;
+    font-weight: 400;
+    color: #555;
+}
+
+.stats {
+    display: flex;
+    gap: 36px;
+}
+
+.stats div {
+    display: flex;
+    flex-direction: column;
+}
+
+.stats strong {
+    font-size: 20px;
+    color: #1e1e2f;
+}
+
+.stats span {
+    font-size: 12px;
+    color: #666;
+}
+
+.items-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.filter-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.tab {
+    padding: 6px 18px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    background-color: white;
+    cursor: pointer;
+    font-size: 13px;
+    border-color: #4f2ce6;
+}
+
+.search-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
