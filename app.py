@@ -6,5 +6,9 @@ def index():
 @app.route("/about")
 def about():
     return render_template('items.html')
+@app.route("/lost")
+def lost():
+    return render_template('report.html')
 if __name__ == "__main__":
     app.run(debug=True) 
+       
