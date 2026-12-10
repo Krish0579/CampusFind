@@ -1,0 +1,48 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    font-family: 'Poppins', sans-serif;
+}
+.a:hover{
+    text-decoration: none;
+    color: rgb(235, 221, 221);
+    font-size: 20px;
+    
+}
+.head{
+    text-align: left;
+    font-size: 30px;
+    color: #020202;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom:0px;
+
+}
+.head span{
+    color:blue;
+}
+#one {
+    margin:0px;
+    padding-left:60px;
+    padding-bottom:10px;
+    font-size :60px;
+    font-family: 'Space Grotesk', sans-serif;
+}
+.text{
+    padding:20px;
+    padding-left:60px;
+    padding-bottom:100px;
+}
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 60px; 
+}
+.o{
+    padding:0px;
+    padding-left:60px;
+    margin:0px;
+    font-size:20px;
+}
