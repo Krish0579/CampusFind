@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Local build / dist / env
+.dist/
+dist/
+build/
+.env
+*.db
+*.sqlite3
