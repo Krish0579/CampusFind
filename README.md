@@ -7,6 +7,7 @@ A simple lost-and-found web app for college campuses built with Flask, HTML, and
 - **Home page (`/`)**: Landing page with quick buttons to jump to lost or found item reporting.
 - **About & contact page (`/about`)**: Overview of CampusFinder along with email and phone contact details.
 - **Lost & found board (`/lost`)**: Search bar, Lost/Found filter tabs, summary stats, and a responsive card grid of reported campus items.
+- **Report item form (`/found`)**: Submission form (`templates/lost.html`) with item name, category, date, last seen location, description, and optional image upload.
 - **Database stub (`database.py`)**: Reserved for wiring up persistent storage next.
 
 ## Tech stack
@@ -19,7 +20,7 @@ A simple lost-and-found web app for college campuses built with Flask, HTML, and
 
 ```text
 CampusFind/
-├── app.py                  # Flask routes (/, /about, /lost)
+├── app.py                  # Flask routes (/, /about, /lost, /found)
 ├── database.py             # Database module (work in progress)
 ├── requirements.txt        # Python dependencies
 ├── static/
@@ -28,6 +29,7 @@ CampusFind/
     ├── index.html          # Home page
     ├── items.html          # About & contact page served at /about
     ├── report.html         # Lost & found items board served at /lost
+    ├── lost.html           # Report lost/found item form served at /found
     └── about.html          # Standalone about template
 ```
 
@@ -58,6 +60,6 @@ CampusFind/
 
 ## Next things to add
 
-- Connect `database.py` (SQLite) so new reports are saved instead of hardcoded in HTML.
-- Add the `/found` route and submission form for reporting found items.
+- Connect `database.py` (SQLite) and handle `POST /found` so submitted reports are saved instead of hardcoded in HTML.
+- Add the `/contact` route or link it to the contact section.
 - Hook up the search bar and `All / Lost / Found` filter buttons with JavaScript or backend queries.
