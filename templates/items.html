@@ -3,140 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - CampusFinder</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <title>About - Campus Find App</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <style>
         body {
             margin: 0;
             min-height: 100vh;
-            background: linear-gradient(120deg, #b8f5b8, #f2edd7);
+            background: linear-gradient(to right, rgb(125, 245, 125), #e9e1c0);
+            background-repeat: no-repeat;
             font-family: 'Poppins', sans-serif;
-            color: #1e1e2f;
         }
-        .about-wrap {
-            max-width: 1050px;
-            margin: 30px auto 50px auto;
-            padding: 0 24px;
+        .contact {
+            max-width: 850px;
+            margin: 25px auto;
+            padding: 20px 30px;
+            line-height: 1.6;
         }
-        .about-hero {
-            background: rgba(255, 255, 255, 0.88);
-            border-radius: 16px;
-            padding: 36px 40px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+        .contact h1 {
+            margin-bottom: 16px;
+        }
+        .contact p {
+            margin-bottom: 12px;
+        }
+        .contact-info {
+            margin-top: 20px;
             text-align: center;
         }
-        .about-hero h1 {
-            margin: 0 0 12px 0;
-            font-size: 34px;
-            color: #1a1a2e;
-        }
-        .about-hero h1 span {
-            color: #2828dc;
-        }
-        .about-hero p {
-            max-width: 740px;
-            margin: 0 auto 14px auto;
-            line-height: 1.7;
-            color: #444;
-        }
-        .steps-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            margin: 28px 0;
-        }
-        .step-card {
-            background: rgba(255, 255, 255, 0.9);
-            border-radius: 14px;
-            padding: 24px 22px;
-            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
-            border: 1px solid rgba(40, 40, 220, 0.08);
-        }
-        .step-num {
-            display: inline-block;
-            background: #2828dc;
-            color: #fff;
-            font-size: 12px;
-            font-weight: 600;
-            padding: 4px 10px;
-            border-radius: 20px;
-            margin-bottom: 10px;
-        }
-        .step-card h3 {
-            margin: 0 0 8px 0;
-            font-size: 17px;
-            color: #1e1e2f;
-        }
-        .step-card p {
-            margin: 0;
-            font-size: 14px;
-            line-height: 1.55;
-            color: #555;
-        }
-        .campus-gallery {
-            display: flex;
-            justify-content: center;
-            gap: 24px;
-            flex-wrap: wrap;
-            margin: 28px 0;
-        }
-        .campus-gallery img {
-            width: 440px;
-            max-width: 100%;
-            height: 260px;
-            object-fit: cover;
-            border-radius: 14px;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-        }
-        .contact-card {
-            background: rgba(255, 255, 255, 0.92);
-            border-radius: 14px;
-            padding: 26px 32px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 16px;
-            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
-        }
-        .contact-card h2 {
-            margin: 0 0 4px 0;
-            font-size: 20px;
-        }
-        .contact-card p {
-            margin: 0;
-            color: #555;
-            font-size: 14px;
-        }
-        .contact-links {
-            display: flex;
-            gap: 14px;
-            flex-wrap: wrap;
-        }
-        .contact-pill {
+        .contact-info a {
+            color: rgb(40, 40, 220);
             text-decoration: none;
-            background: #eef0ff;
-            color: #2828dc;
-            padding: 10px 16px;
-            border-radius: 8px;
-            font-size: 14px;
-            font-weight: 500;
-            border: 1px solid #d4d8ff;
+            font-weight: 600;
         }
-        .contact-pill:hover {
-            background: #2828dc;
-            color: #fff;
+        .contact-info a:hover {
+            text-decoration: underline;
         }
-        @media (max-width: 780px) {
-            .steps-grid {
-                grid-template-columns: 1fr;
-            }
-            .about-hero {
-                padding: 26px 22px;
-            }
+        .img1, .img2 {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
         }
     </style>
 </head>
@@ -152,53 +54,25 @@
     </div>
     <hr>
 
-    <div class="about-wrap">
-        <section class="about-hero">
-            <h1>About <span>CampusFinder</span></h1>
-            <p>
-                CampusFinder is a simple lost-and-found platform built for students and campus staff.
-                Whether you misplaced your keys, wallet, ID card, or headphones, it gives everyone
-                one shared place to report items and reconnect with their owners.
-            </p>
-            <p>
-                Instead of scattered group messages or notice boards, anyone who finds something on
-                campus can post it in seconds and help keep our campus connected.
-            </p>
-        </section>
+    <div class="contact">
+        <h1><u>About Campus Finder</u></h1>
+        <p>Campus Finder is a web application designed to help students and staff locate lost items
+        on campus. Our platform allows users to report lost and found items, making it easier for individuals to reunite with their belongings.</p>
+        <p>Whether you've misplaced your keys, wallet, or any other personal item, Campus Finder provides a convenient way to connect with others who may have found it. Our goal is to create a supportive community where everyone can help each other recover lost items.</p>
+        <p>Feel free to explore our website and report any lost or found items. Together, we can make our campus a safer and more connected place.</p>
 
-        <section class="steps-grid">
-            <div class="step-card">
-                <span class="step-num">Step 1</span>
-                <h3>Report an Item</h3>
-                <p>Post details like item name, category, date, and last seen location using the report form.</p>
-            </div>
-            <div class="step-card">
-                <span class="step-num">Step 2</span>
-                <h3>Browse &amp; Filter</h3>
-                <p>Check the Lost &amp; Found board to quickly search or filter between lost and found reports.</p>
-            </div>
-            <div class="step-card">
-                <span class="step-num">Step 3</span>
-                <h3>Claim &amp; Reconnect</h3>
-                <p>Verify the item details and reach out directly so belongings get back to the right person.</p>
-            </div>
-        </section>
-
-        <div class="campus-gallery">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXvcJu1H_UiqGsOKoeeZhT2Wkd0-Ffn_j07sJrGNBuUA&s=10" alt="Campus life">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYPhxpfWq84t4HHGWPgzCKILnFVMl4j8V0mabFT53nbQ&s=10" alt="Students on campus">
+        <div class="contact-info">
+            <h3>Mail Us: <a href="mailto:info@campusfinder.com">info@campusfinder.com</a></h3>
+            <h3>Call Us: <a href="tel:9876543457">9876543457</a></h3>
         </div>
-
-        <section class="contact-card">
-            <div>
-                <h2>Need help or want to reach out?</h2>
-                <p>Contact the CampusFinder team for support or item verification.</p>
-            </div>
-            <div class="contact-links">
-                <a class="contact-pill" href="mailto:info@campusfinder.com">info@campusfinder.com</a>
-                <a class="contact-pill" href="tel:9876543457">9876543457</a>
-            </div>
-        </section>
     </div>
+
+    <div class="image">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXvcJu1H_UiqGsOKoeeZhT2Wkd0-Ffn_j07sJrGNBuUA&s=10" alt="Campus Image" class="img1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYPhxpfWq84t4HHGWPgzCKILnFVMl4j8V0mabFT53nbQ&s=10" alt="Campus Image" class="img2">
+    </div>
+
+    <hr>
+    <p style="text-align: center; padding-bottom: 16px;">For More Information: <a href="https://campusfinder.com/contact">Contact Us</a></p>
 </body>
 </html>
