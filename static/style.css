@@ -287,3 +287,7 @@ text-align: center;
         grid-template-columns: 1fr;
     }
 }
+.ha{
+    border-radius:6px;
+
+}
