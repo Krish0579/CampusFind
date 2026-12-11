@@ -9,6 +9,9 @@ def about():
 @app.route("/lost")
 def lost():
     return render_template('report.html')
+@app.route("/found")
+def found():
+    return render_template('lost.html')
 if __name__ == "__main__":
     app.run(debug=True) 
        
