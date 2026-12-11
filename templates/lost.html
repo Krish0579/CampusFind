@@ -9,10 +9,30 @@ body {
   min-height: 100vh;
   background: linear-gradient(to right, violet, white);
   font-family: sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+}
+
+.head {
+  font-size: 30px;
+  color: #020202;
+  margin: 0;
+}
+
+.head span {
+  color: blue;
+}
+
+.page-center {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 20px;
+  padding: 30px 20px;
 }
 
 .main-wrapper {
@@ -99,6 +119,18 @@ input, select, textarea {
 
 </style>
 <body>
+        <div class="navbar">
+        <h1 class="head">Campus<span>Finder</span></h1>
+        <div class="ha">
+            <a href="/">Home</a> |
+            <a href="/about">About</a> |
+            <a href="/lost">Lost Item</a> |
+            <a href="/found">Report Item</a>
+        </div>
+    </div>
+    <hr>
+    <div class="page-center">
+        <div class="main-wrapper">
     <div class="main">
     <div class="report">
     <h1 class="hoi">Report Lost Items</h1>
@@ -161,7 +193,7 @@ input, select, textarea {
 
             </form>
         </div>
-
+        </div>
     </div>
 
 </body>
